@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>false</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <RootNamespace>FolderEx</RootNamespace>
+    <AssemblyName>FolderEx</AssemblyName>
+    <AssemblyTitle>FolderEx</AssemblyTitle>
+    <Product>FolderEx</Product>
+    <Company>onlyyoussef</Company>
+    <Authors>onlyyoussef</Authors>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0</FileVersion>
+    <Description>Per-user theme system for the real Windows File Explorer: presets, darkness, accent, wallpaper. One click restores Windows' original values.</Description>
+    <ApplicationIcon>..\..\assets\app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+
+  
+  <PropertyGroup Condition="'$(PublishProfile)' == 'win-x64'">
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    
+    <Resource Include="..\..\assets\app.ico" Link="assets\app.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    
+    <None Update="native\ExplorerBlurMica.dll"
+          CopyToOutputDirectory="PreserveNewest"
+          CopyToPublishDirectory="PreserveNewest"
+          ExcludeFromSingleFile="true"
+          TargetPath="ExplorerBlurMica.dll" />
+  </ItemGroup>
+
+</Project>

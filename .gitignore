@@ -1,0 +1,47 @@
+# build output
+[Bb]in/
+[Oo]bj/
+dist/
+out/
+artifacts/
+publish/
+*.user
+*.suo
+*.userprefs
+*.userosscache
+*.sln.docstates
+
+# visual studio / rider / vscode
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+*.rsuser
+*.DotSettings.user
+
+# nuget
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# test / coverage
+TestResults/
+coverage*.json
+coverage*.xml
+*.coverage
+*.coveragexml
+
+# publish leftovers
+*.pdb
+*.log
+*.tmp
+*.bak
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# local app state (never commit user settings)
+.settings.local.json
