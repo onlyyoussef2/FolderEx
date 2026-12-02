@@ -30,11 +30,10 @@ the preview on the right shows the values that actually get written.
 - **Transparency** — real blur / acrylic / mica inside real File Explorer windows, with options for the address bar, toolbar, split line, border and ribbon.
 
 <p align="center">
-  <img src="assets/explorer-blur.png" width="100%" alt="Acrylic transparency in a real File Explorer window">
+  <img src="assets/windows-10-11.png" width="100%" alt="Windows 10 and Windows 11 Explorer">
 </p>
 
-*The transparency layer, live — a real folder window on Windows 11 with acrylic
-enabled, wallpaper bleeding through the file pane.*
+*Windows 10 next to Windows 11 — one build, one click, same values on both.*
 
 ## Usage
 
